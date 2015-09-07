@@ -8,7 +8,7 @@
 
 ---
 
-**System Description:**
+###System Description
 
 OpenVNAVI is a vest equipped with a depth sensor and array of vibration motor units that allow people with visual impairment to avoid obstacles in the environment.
 
@@ -20,6 +20,8 @@ With this method the vibration motor unit array is able to represent a vibratory
 
 ---
 
+###Pictures
+
 ![](https://github.com/davidanton/OpenVNAVI/blob/master/doc/img/overview.png)
 
 ![](https://github.com/davidanton/OpenVNAVI/blob/master/doc/img/array1.JPG)
@@ -27,3 +29,9 @@ With this method the vibration motor unit array is able to represent a vibratory
 ![](https://github.com/davidanton/OpenVNAVI/blob/master/doc/img/vest_front.png)
 
 ![](https://github.com/davidanton/OpenVNAVI/blob/master/doc/img/specimen.JPG)
+
+![](https://github.com/davidanton/OpenVNAVI/blob/master/doc/img/driver_unit2.png)
+
+![](https://github.com/davidanton/OpenVNAVI/blob/master/doc/img/pcb.jpg)
+
+![](https://github.com/davidanton/OpenVNAVI/blob/master/doc/img/enclosure01.JPG)
