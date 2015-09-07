@@ -1,5 +1,3 @@
-## Setting Up the Raspberry Pi 2
-
 ### Installing Raspbian Wheezy
 
 First you need to install the Raspbian Wheezy operating system on the Pi. The official guides provide step-by-step instructions for Linux, Mac OS and Windows.
